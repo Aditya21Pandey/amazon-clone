@@ -24,7 +24,7 @@
 }
 
 .logo {
-    background-image: url("amazon_logo.png");
+    background-image: url("images/amazon_logo.png");
     background-size: cover;
     height: 100%;
     width: 100%;
@@ -109,7 +109,7 @@
 .flag {
     height: 15px;
     width: 20px;
-    background-image: url("american-flag.png");
+    background-image: url("images/american-flag.png");
     background-size: cover;
     align-self: flex-end;
 }
@@ -184,8 +184,9 @@ span {
 
 /* hero section */
 .hero-section {
-    height: 300px;
-    background-image: url("hero-image.jpg");
+    height: 335px;
+    width: 100%;
+    background-image: url("images/hero-image2.jpg");
     background-size: cover;
     display: flex;
     justify-content: center;
@@ -193,7 +194,7 @@ span {
 
 .hero-mssg {
     height: 17px;
-    width: 800px;
+    width: 1160px;
     background-color: white;
     font-size: 12px;
     color: black;
@@ -202,7 +203,6 @@ span {
     display: flex;
     justify-content: center;
     align-items: center;
-    border-radius: 3px;
 }
 
 .hero-mssg a {
@@ -218,25 +218,25 @@ span {
 .shopping a {
     width: 276px;
     height: 100%;
-    background-color: blue;
+    background-color: white;
     border-radius: 15px;
     margin-top: 7px;
 }
 
 .box1 {
-    background-image: url("box1_img.jpg");
+    background-image: url("images/box1_img.jpg");
 }
 
 .box2 {
-    background-image: url("box2_img.jpg");
+    background-image: url("images/box4_img.jpg");
 }
 
 .box3 {
-    background-image: url("box3_img.jpg");
+    background-image: url("images/box3_img.jpg");
 }
 
 .box4 {
-    background-image: url("box4_img.jpg");
+    background-image: url("images/box2_img.jpg");
 }
 
 .boxes p {
@@ -249,12 +249,106 @@ span {
 
 .boxes {
     text-decoration: none;
-    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.5);
     background-size: cover;
 }
 
 .boxes:hover {
-    box-shadow: 0 6px 16px rgba(0, 0, 0, 1);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.25);
+}
+
+.shopping2 {
+    margin-top: 20px;
+    height: 625px;
+    display: flex;
+}
+
+.new-year {
+    margin-left: 24px;
+    height: 620px;
+    width: 390px;
+    display: flex;
+    flex-direction: column;
+    background-image: url("images/new-yr.png");
+    background-size: cover;
+    border-radius: 15px;
+    text-decoration: none;
+    color: black;
+    font-size: 20px;
+    align-items: flex-start;
+}
+
+.new-year p {
+    margin-left: 15px;
+}
+
+.new-year:hover {
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.25);
+}
+
+.shopping22 {
+    display: flex;
+    height: 620px;
+    width: 100%;
+    flex-direction: column;
+    margin-left: 2px;
+}
+
+.s221 {
+    height: 410px;
+    width: 100%;
+    display: flex;
+    justify-content: space-evenly;
+} 
+
+.s221b {
+    height: 400px;
+    width: 250px;
+    background-size: cover;
+    border-radius: 15px;
+    text-decoration: none;
+    color: black;
+}
+
+.s221b p {
+    margin-left: 15px;
+}
+
+.s221p1 {
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.s221p2 {
+    font-size: 15px;
+}
+
+.s222 {
+    height: 200px;
+    width: 100%;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: flex-end;
+}
+
+.s222b {
+    height: 180px;
+    width: 140px;
+    background-color: green;
+    border-radius: 15px;
+    background-size: cover;
+    text-decoration: none;
+}
+
+.s222b p {
+    margin-left: 10px;
+    margin-top: 5px;
+    color: black;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.s221b:hover, .s222b:hover {
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.25);
 }
 
 .footer-main {
@@ -311,5 +405,4 @@ span {
 .footer-copyright p {
     font-size: 12px;
     color: #0f1111;
-
 }
